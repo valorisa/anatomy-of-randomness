@@ -25,6 +25,7 @@ EN_BODY = """## The docs folder
 - [Hardware sources and their limits](docs/hardware-threats.md)
 - [Threat modeling for randomness](docs/threat-modeling.md)
 - [Myths and misconceptions](docs/myths-and-misconceptions.md)
+- [Sponge constructions as DRBG and XOF](docs/sponge-drbg.md)
 """
 
 FR_BODY = """## Le dossier docs
@@ -36,6 +37,7 @@ FR_BODY = """## Le dossier docs
 - [Sources matérielles et leurs limites](docs/hardware-threats.md)
 - [Modélisation de menace](docs/threat-modeling.md)
 - [Mythes et idées reçues](docs/myths-and-misconceptions.md)
+- [Constructions sponge comme DRBG et XOF](docs/sponge-drbg.md)
 """
 
 TARGETS = [

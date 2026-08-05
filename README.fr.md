@@ -225,3 +225,4 @@ d'exploitation, et ne construisez jamais la vôtre.
 - [Sources matérielles et leurs limites](docs/hardware-threats.md)
 - [Modélisation de menace](docs/threat-modeling.md)
 - [Mythes et idées reçues](docs/myths-and-misconceptions.md)
+- [Constructions sponge comme DRBG et XOF](docs/sponge-drbg.md)
