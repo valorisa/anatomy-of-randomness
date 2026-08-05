@@ -210,6 +210,10 @@ sources, apportez de la nuance, laissez l'ego à la porte.
 
 MIT. Voir le fichier [LICENSE](LICENSE).
 
+## Source
+
+Ce dépôt est né d'une discussion sur une vidéo YouTube sur l'aléa et la cryptographie : [Vidéo source](https://youtu.be/hME7f44pwI0?is=I-ANw15QTn8quEy0).
+
 ## Avertissement
 
 Contenu pédagogique uniquement. Pour de la cryptographie de production,

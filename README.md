@@ -206,6 +206,10 @@ nuance, leave ego at the door.
 
 MIT. See the [LICENSE](LICENSE) file.
 
+## Source
+
+This repository was born from a discussion on a YouTube video about randomness and cryptography: [Video source](https://youtu.be/hME7f44pwI0?is=I-ANw15QTn8quEy0).
+
 ## Disclaimer
 
 Educational content only. For production cryptography, use audited
