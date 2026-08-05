@@ -215,3 +215,13 @@ MIT. Voir le fichier [LICENSE](LICENSE).
 Contenu pédagogique uniquement. Pour de la cryptographie de production,
 utilisez des bibliothèques auditées et les primitives du système
 d'exploitation, et ne construisez jamais la vôtre.
+
+## Le dossier docs
+
+- [Pourquoi ce dépôt existe](docs/why-this-repo-exists.md)
+- [Comment ne pas générer d'aléa](docs/how-not-to-generate-randomness.md)
+- [Implémentations réelles](docs/real-world-implementations.md)
+- [Aléa en environnements virtualisés](docs/virtualized-environments.md)
+- [Sources matérielles et leurs limites](docs/hardware-threats.md)
+- [Modélisation de menace](docs/threat-modeling.md)
+- [Mythes et idées reçues](docs/myths-and-misconceptions.md)

@@ -210,3 +210,13 @@ MIT. See the [LICENSE](LICENSE) file.
 
 Educational content only. For production cryptography, use audited
 libraries and operating system primitives, and never build your own.
+
+## The docs folder
+
+- [Why this repository exists](docs/why-this-repo-exists.md)
+- [How not to generate randomness](docs/how-not-to-generate-randomness.md)
+- [Real world implementations](docs/real-world-implementations.md)
+- [Randomness in virtualized environments](docs/virtualized-environments.md)
+- [Hardware sources and their limits](docs/hardware-threats.md)
+- [Threat modeling for randomness](docs/threat-modeling.md)
+- [Myths and misconceptions](docs/myths-and-misconceptions.md)
