@@ -49,7 +49,7 @@ Two properties matter for randomness applications:
 
 The capacity sets the security ceiling:
 
-- Collision and distinguishing attacks cost about c/2 work.
+- Generic collision attacks are bounded by approximately 2^(c/2), while generic distinguishing and preimage bounds depend on the specific sponge security theorem.
 - SHAKE128 therefore targets 128-bit security, SHAKE256 targets
   256-bit security.
 - The output length you request does not raise security: squeezing one
@@ -72,7 +72,7 @@ A sponge becomes a DRBG almost for free:
 3. Reseed: absorb fresh entropy, then continue squeezing.
 
 Because absorb mixes new input into the whole state through the
-permutation, reseeding with unknown entropy restores security even
+permutation, reseeding with unknown entropy can restore security even
 after a state compromise: this is the recovery property. An attacker
 who knew the old state cannot predict outputs after a reseed with
 enough fresh entropy.
@@ -96,10 +96,10 @@ state compromise exposes the whole past.
 | --- | --- | --- | --- |
 | Core primitive | Keccak-f permutation | HMAC (hash) | AES block cipher |
 | State width | 1600 bits | hash state | key, counter and V |
-| Secret key handling | none, state only | key renewed by updates | key renewed by updates |
+| Secret key handling | internal secret state | key renewed by updates | key renewed by updates |
 | Backtracking resistance | needs an explicit fix | built in by key update | built in by key update |
 | Throughput | medium | medium | high with AES-NI |
-| Standardization | FIPS 202, SP 800-185 | SP 800-90A | SP 800-90A |
+| Standardization | Building blocks in FIPS 202, SP 800-185 (no NIST DRBG standard) | SP 800-90A | SP 800-90A |
 | Typical home | embedded, SHA-3 hardware | general purpose | high performance servers |
 
 The table explains why SP 800-90A standardized HMAC and CTR DRBGs:
@@ -152,7 +152,7 @@ close to uniform for arbitrary weak sources.
 
 The engineering conclusion is unchanged from the rest of this
 repository: estimate the min-entropy of your source, squeeze no more
-than you put in, and treat the sponge as a heuristic cryptographic
+than you put in, and treat the sponge as a practical cryptographic
 conditioner validated by practice, not by an extraction proof.
 
 ## Real-world usage
