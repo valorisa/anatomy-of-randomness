@@ -1,7 +1,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit)
-[![Markdown Lint](https://img.shields.io/github/actions/workflow/status/valorisa/rng-entropy-field-guide/markdown-lint.yml?label=markdownlint)](https://github.com/valorisa/rng-entropy-field-guide/actions/workflows/markdown-lint.yml)
-[![Last commit](https://img.shields.io/github/last-commit/valorisa/rng-entropy-field-guide)](https://github.com/valorisa/rng-entropy-field-guide/commits/main/)
-[![Issues](https://img.shields.io/github/issues/valorisa/rng-entropy-field-guide)](https://github.com/valorisa/rng-entropy-field-guide/issues)
+[![Markdown Lint](https://img.shields.io/github/actions/workflow/status/valorisa/anatomy-of-randomness/markdown-lint.yml?label=markdownlint)](https://github.com/valorisa/anatomy-of-randomness/actions/workflows/markdown-lint.yml)
+[![Last commit](https://img.shields.io/github/last-commit/valorisa/anatomy-of-randomness)](https://github.com/valorisa/anatomy-of-randomness/commits/main/)
+[![Issues](https://img.shields.io/github/issues/valorisa/anatomy-of-randomness)](https://github.com/valorisa/anatomy-of-randomness/issues)
 
 # Randomness, Entropy and RNGs: A Field Guide
 
